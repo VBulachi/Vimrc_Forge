@@ -24,3 +24,4 @@ set title
 set mouse=a
 "set tw=84
 
+"wenn u wish to set to the background a runing program so u can work in terminal, let s say, you press ctrl +z, and "fg" in terminal command when u whan t to have it restored back
