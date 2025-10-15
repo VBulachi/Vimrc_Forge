@@ -1,0 +1,22 @@
+
+#Ignore everything
+*
+
+#But make an exception for these files
+!.gitignore
+!.vimrc
+!.git/
+#*/README
+#and so on..
+
+#even if they are in subdirectories !*/
+
+
+
+
+
+
+
+
+
+
